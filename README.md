@@ -49,7 +49,7 @@ Moreover, send the **presentation slides link** on  **Monday 11:59pm**.
 | 11/10 | Tue 18:30 | - | CVPR 2027 Deadline | No Reading Group :book:|
 | 11/17 | Tue 18:30 | - | ICLR 2027 Rebuttal | No Reading Group :book:|
 | 11/24 | Tue 18:30 | 309 | Yong&nbsp;Hyun&nbsp;Ahn | Interpreting Physics in Video World Models [[Sonia Joseph et al., ICML 2026](https://arxiv.org/pdf/2602.07050)][[slides](https://docs.google.com/presentation/d/16qoTWKt6ZNI6bugRhGN5-Nj4rEcuLSO-/edit?usp=sharing&ouid=110885157080048995296&rtpof=true&sd=true)]|
-| 12/01 | Tue 18:30 | 211-1 | Junpyo&nbsp;Hong | |
+| 12/01 | Tue 18:30 | 211-1 | Junpyo&nbsp;Hong | INSID3: Training-Free In-Context Segmentation with DINOv3[[Claudia Cuttano et al., CVPR 2026](https://arxiv.org/pdf/2603.28480)]|
 | 12/08 | Tue 18:30 | - | Final | No Reading Group :book:|
 | 12/15 | Tue 18:30 | - | Final | No Reading Group :book:|
 | 12/22 | Tue 18:30 | - | - | No Reading Group :book:|
